@@ -1,15 +1,25 @@
-# Занятие 7 SQL и проверка расчётов проекта
+# Занятие 7. SQL и проверка расчётов проекта
 
 2026-12-05. Две пары по 90 минут.
 
 ## Лекция
 
-[Слайды PDF](lecture/lecture_slides.pdf) · [Конспект](lecture/lecture_notes.md) · [Конспект PDF](lecture/lecture_notes.pdf).
+[Слайды PDF](lecture/lecture_slides.pdf) · [PowerPoint](lecture/lecture_slides.pptx) · [Конспект](lecture/lecture_notes.md) · [Конспект PDF](lecture/lecture_notes.pdf).
+
+Презентация содержит 24 слайда. Номера разделов конспекта соответствуют слайдам.
+
+### SQL в DBeaver и Python
+
+- [Готовая база SQLite](data/lecture_07.sqlite): записи HMDA, справочник организаций и небольшие таблицы примеров со слайдов.
+- [Все запросы по 24 слайдам](lecture/lecture_07.sql): 12 SQL-фрагментов непосредственно со слайдов и дополнительные проверки, всего 40 запросов.
+- [Запуск в DBeaver](lecture/sql_demo.md) и [параметр слайда 20](lecture/20_parameters_dbeaver.sql).
+- [Демонстрационный ноутбук](lecture/lecture_demo.ipynb): те же запросы и независимая сверка SQL с pandas на слайде 22.
+- [Сверка SQL и pandas отдельным скриптом](lecture/verify_sql_vs_pandas.py).
+
+В DBeaver создайте подключение SQLite к файлу базы и выберите это подключение для SQL-редактора. В Python запустите ноутбук из папки lecture/; база открывается только для чтения. Интернет и отдельный сервер для запросов не нужны. При первом подключении DBeaver может предложить установить драйвер SQLite.
 
 ## Практика
 
-[Обсуждение графиков и устойчивости после лекции 6](practice/guide.md). Разбираем результаты по предыдущей лекции.
+[Обсуждение графиков и устойчивости после лекции 6](practice/guide.md). Обсуждаем применение предыдущей лекции к проектам.
 
-[Расписание](../../course/schedule.md) · [Оценивание](../../course/assessment.md).
-
-[Демонстрационный ноутбук SQL](lecture/lecture_demo.ipynb). В нём используется встроенный модуль sqlite3. Исходные CSV находятся в data/.
+[Расписание](../../course/schedule.md) · [Оценивание](../../course/assessment.md) · [Проект и защита](../../course/project_defense.md).
